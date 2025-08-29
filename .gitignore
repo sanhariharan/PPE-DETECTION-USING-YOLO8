@@ -1,0 +1,35 @@
+# Ignore large model weights and cache files
+ppe_production/ppe_full_training/weights/*.pt
+ppe_production/ppe_full_training/weights/*.onnx
+ppe_production/ppe_full_training/weights/*.torchscript
+ppe_production/ppe_full_training/weights/*.engine
+ppe_production/ppe_full_training/weights/*.cache
+
+# Ignore dataset and cache
+train/
+valid/
+test/
+dataset_70_15_15/
+exports/
+runs/
+test_runs/
+training_outputs/
+
+# Ignore logs and debug files
+debug.log
+ppe_training.log
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore other temp files
+*.log
+*.tmp
+*.cache
+
+# Keep README and scripts
+!README.md
+!ppe_webcam_test.py
+!ppe_webcam_test_selectcam.py
+!ppe_yolov8_training.py
+!requirements.txt

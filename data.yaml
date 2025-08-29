@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 8
+names: ['Gloves', 'Helmet', 'No-Gloves', 'No-Helmet', 'No-Shoes', 'No-Vest', 'Shoes', 'Vest']
+
+roboflow:
+  workspace: conal-oliver
+  project: violation-ppe
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/conal-oliver/violation-ppe/dataset/1
